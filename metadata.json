@@ -1,0 +1,7 @@
+{
+  "name": "BlinkCraft & Jain Online",
+  "description": "Premium personalized gifts and comprehensive stationery & printing services in Indore.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
